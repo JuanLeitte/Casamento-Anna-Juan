@@ -1,0 +1,165 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0; /* Um fundo suave */
+    overflow-x: hidden; /* Previne scroll horizontal */
+}
+
+.container {
+    text-align: center;
+    max-width: 90%; /* Limita a largura do container principal */
+}
+
+.envelope-container {
+    position: relative;
+    cursor: pointer;
+    width: fit-content; /* Ajusta a largura ao conteúdo da imagem */
+    margin: 0 auto; /* Centraliza */
+}
+
+.envelope-image {
+    max-width: 100%; /* Garante que a imagem não transborde */
+    height: auto;
+    display: block; /* Remove espaço extra abaixo da imagem */
+    transition: transform 0.5s ease-out; /* Adiciona transição para o efeito de "sumir" */
+}
+
+.open-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%; /* Ajuste conforme a área clicável que você quer */
+    height: 30%; /* Ajuste conforme a área clicável que você quer */
+    background-color: rgba(255, 255, 255, 0); /* Botão transparente */
+    border: none;
+    cursor: pointer;
+    font-size: 1.5em; /* Tamanho da fonte do botão */
+    color: transparent; /* Texto invisível, se quiser que a imagem do envelope tenha o texto */
+    text-shadow: 0 0 5px rgba(0,0,0,0.3); /* Adiciona uma leve sombra para "ver" o texto em alguns casos */
+    /* Se você quer que o texto "ABRIR CONVITE" apareça: */
+    /* color: #5a3c2b; */ /* Cor do texto */
+    /* background-color: rgba(255, 255, 255, 0.7); */ /* Fundo levemente visível */
+    /* padding: 10px 20px; */
+    /* border-radius: 5px; */
+    /* border: 1px solid #5a3c2b; */
+}
+
+
+.convite-aberto-container {
+    opacity: 0; /* Inicia transparente */
+    transform: translateY(20px); /* Inicia um pouco para baixo */
+    transition: opacity 1s ease-out, transform 1s ease-out; /* Transição suave para aparecer */
+    max-width: 100%; /* Garante que o container se ajuste */
+    margin: 0 auto; /* Centraliza */
+}
+
+.convite-aberto-image {
+    max-width: 100%; /* Garante que a imagem não transborde */
+    height: auto;
+    display: block; /* Remove espaço extra abaixo da imagem */
+}
+
+/* Classes para controlar a visibilidade e animação */
+.hidden {
+    display: none;
+}
+
+.fade-out {
+    opacity: 0 !important; /* Força a opacidade para 0 */
+    transform: translateY(-50px) !important; /* Move para cima ao sumir */
+}
+
+.visible {
+    opacity: 1 !important;
+    transform: translateY(0px) !important;
+}
+
+.convite-aberto-container {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+    max-width: 100%;
+    margin: 0 auto;
+}
+
+/* Novo wrapper para a imagem e os links */
+.convite-content-wrapper {
+    position: relative; /* Essencial para posicionar os links absolutos */
+    display: inline-block; /* Para que o wrapper se ajuste ao tamanho da imagem */
+    max-width: 100%;
+    height: auto;
+}
+
+.convite-aberto-image {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Estilos para as áreas clicáveis */
+.clickable-area {
+    position: absolute;
+    cursor: pointer;
+    /* Remover o sublinhado padrão do link */
+    text-decoration: none; 
+    /* Opcional: Para visualizar a área do link durante o desenvolvimento */
+    /* border: 1px dashed red; */ 
+    /* background-color: rgba(255, 0, 0, 0.1); */
+
+    /* Efeito ao passar o mouse (hover) */
+    transition: background-color 0.3s ease;
+}
+
+.clickable-area:hover {
+    background-color: rgba(255, 255, 255, 0.2); /* Um leve realce transparente */
+    border-radius: 5px; /* Bordas arredondadas para o realce */
+}
+
+/* Posicionamento específico para cada link - ESTES VALORES SÃO APROXIMADOS E PRECISAM SER AJUSTADOS! */
+/* Você terá que ajustar 'top', 'left', 'width', 'height' para que se encaixem perfeitamente sobre os textos na sua imagem. */
+
+/* Confirme sua presença aqui */
+.confirm-presence-link {
+    top: 46%;
+    left: 15%;
+    width: 75%;
+    height: 3%;
+    z-index: 10;
+}
+
+/* Local da Cerimônia */
+.ceremony-location-link {
+    top: 53.3%;
+    left: 37%;
+    width: 55%;
+    height: 3%;
+    z-index: 10;
+}
+
+/* Local da Recepção */
+.reception-location-link {
+    top: 59.5%;
+    left: 10%;
+    width: 55%;
+    height: 3%;
+    z-index: 10;
+}
+
+/* Lista de Presentes */
+.gift-list-link {
+    top: 85%;
+    left: 20%;
+    width: 60%;
+    height: 3%;
+    z-index: 10;
+}
+
+/* ... (Seu CSS existente acima, incluindo as classes .convite-aberto-container, .convite-content-wrapper, .convite-aberto-image, .clickable-area e .clickable-area:hover) ... */
+
+/* Posicionamento específico para cada link - ESTES VALORES SÃO APROXIMADOS E PRECISAM SER AJUSTADOS! */
+/* Você terá que ajustar 'top', 'left', 'width', 'height' para que se encaixem perfeitamente sobre os textos na sua imagem. */

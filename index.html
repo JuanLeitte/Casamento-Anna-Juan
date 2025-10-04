@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convite Especial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div id="envelope-container" class="envelope-container">
+            <img src="envelope_fechado.png" alt="Envelope Fechado" class="envelope-image" id="envelope-image">
+            <button id="open-button" class="open-button">
+            </button>
+        </div>
+
+        <div id="convite-aberto-container" class="convite-aberto-container hidden">
+            <!-- A imagem do convite aberto será o plano de fundo ou uma imagem base -->
+            <div class="convite-content-wrapper">
+                <img src="convite_aberto.png" alt="Convite de Casamento" class="convite-aberto-image">
+                
+                <!-- Áreas clicáveis sobrepostas -->
+                <!-- Confirme sua presença -->
+                <a href="https://www.querodecasamento.com.br/lista-de-casamento/Juanna/rsvp/" target="_blank" class="clickable-area confirm-presence-link"></a>
+                
+                <!-- Local da Cerimônia -->
+                <a href="https://maps.app.goo.gl/V9Hk4sNfJdUuq5uLA" target="_blank" class="clickable-area ceremony-location-link"></a>
+                
+                <!-- Local da Recepção -->
+                <a href="https://maps.app.goo.gl/LZnqDUt9FWJJYg1U7" target="_blank" class="clickable-area reception-location-link"></a>
+                
+                <!-- Lista de Presentes -->
+                <a href="https://www.finalfeliz.de/Juanna" target="_blank" class="clickable-area gift-list-link"></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
